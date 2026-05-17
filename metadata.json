@@ -1,0 +1,8 @@
+{
+  "name": "Bokku Mart",
+  "description": "Nigeria's #1 Hard Discount Grocery Store - High-Quality Groceries, Lowest Prices Every Day.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
